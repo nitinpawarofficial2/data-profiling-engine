@@ -1,0 +1,5 @@
+{
+  "db_path": "tpcds.db",
+  "sample_percent": 10,
+  "workers": 4
+}

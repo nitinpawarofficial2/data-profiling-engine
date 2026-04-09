@@ -1,0 +1,3121 @@
+[
+  {
+    "table_name": "call_center",
+    "row_count": 12,
+    "columns": [
+      {
+        "column": "cc_call_center_sk",
+        "min": "1",
+        "max": "12",
+        "distinct_count": 12,
+        "null_count": 0
+      },
+      {
+        "column": "cc_call_center_id",
+        "min": "AAAAAAAABAAAAAAA",
+        "max": "AAAAAAAAKAAAAAAA",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "cc_rec_start_date",
+        "min": "1998-01-01",
+        "max": "2002-01-01",
+        "distinct_count": 4,
+        "null_count": 0
+      },
+      {
+        "column": "cc_rec_end_date",
+        "min": "2000-01-01",
+        "max": "2001-12-31",
+        "distinct_count": 3,
+        "null_count": 6
+      },
+      {
+        "column": "cc_closed_date_sk",
+        "min": null,
+        "max": null,
+        "distinct_count": 0,
+        "null_count": 12
+      },
+      {
+        "column": "cc_open_date_sk",
+        "min": "2450899",
+        "max": "2451136",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "cc_name",
+        "min": "California",
+        "max": "Pacific Northwest",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "cc_class",
+        "min": "large",
+        "max": "small",
+        "distinct_count": 3,
+        "null_count": 0
+      },
+      {
+        "column": "cc_employees",
+        "min": "8",
+        "max": "106",
+        "distinct_count": 10,
+        "null_count": 0
+      },
+      {
+        "column": "cc_sq_ft",
+        "min": "2216",
+        "max": "52736",
+        "distinct_count": 10,
+        "null_count": 0
+      },
+      {
+        "column": "cc_hours",
+        "min": "8AM-12AM",
+        "max": "8AM-8AM",
+        "distinct_count": 3,
+        "null_count": 0
+      },
+      {
+        "column": "cc_manager",
+        "min": "Alden Snyder",
+        "max": "Wayne Ray",
+        "distinct_count": 8,
+        "null_count": 0
+      },
+      {
+        "column": "cc_mkt_id",
+        "min": "2",
+        "max": "6",
+        "distinct_count": 4,
+        "null_count": 0
+      },
+      {
+        "column": "cc_mkt_class",
+        "min": "Extra volunteers think mo",
+        "max": "Records become then; due reserves come. Ev",
+        "distinct_count": 9,
+        "null_count": 0
+      },
+      {
+        "column": "cc_mkt_desc",
+        "min": "At all large findings could prevent merely rich groups. Other fears ought to cover men. Animals ",
+        "max": "Wrong members must get compatibl",
+        "distinct_count": 9,
+        "null_count": 0
+      },
+      {
+        "column": "cc_market_manager",
+        "min": "Daniel Weller",
+        "max": "Matthew Clifton",
+        "distinct_count": 9,
+        "null_count": 0
+      },
+      {
+        "column": "cc_division",
+        "min": "1",
+        "max": "6",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "cc_division_name",
+        "min": "able",
+        "max": "pri",
+        "distinct_count": 5,
+        "null_count": 0
+      },
+      {
+        "column": "cc_company",
+        "min": "1",
+        "max": "6",
+        "distinct_count": 5,
+        "null_count": 0
+      },
+      {
+        "column": "cc_company_name",
+        "min": "able",
+        "max": "pri",
+        "distinct_count": 5,
+        "null_count": 0
+      },
+      {
+        "column": "cc_street_number",
+        "min": "121",
+        "max": "730",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "cc_street_name",
+        "min": "13th North",
+        "max": "Meadow ",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "cc_street_type",
+        "min": "Avenue",
+        "max": "Wy",
+        "distinct_count": 5,
+        "null_count": 0
+      },
+      {
+        "column": "cc_suite_number",
+        "min": "Suite 0",
+        "max": "Suite 80",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "cc_city",
+        "min": "Fairview",
+        "max": "Oak Grove",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "cc_county",
+        "min": "Williamson County",
+        "max": "Williamson County",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "cc_state",
+        "min": "TN",
+        "max": "TN",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "cc_zip",
+        "min": "35709",
+        "max": "38370",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "cc_country",
+        "min": "United States",
+        "max": "United States",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "cc_gmt_offset",
+        "min": "-5.00",
+        "max": "-5.00",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "cc_tax_percentage",
+        "min": "0.00",
+        "max": "0.12",
+        "distinct_count": 7,
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "table_name": "catalog_page",
+    "row_count": 11718,
+    "columns": [
+      {
+        "column": "cp_catalog_page_sk",
+        "min": "1",
+        "max": "11718",
+        "distinct_count": 11718,
+        "null_count": 0
+      },
+      {
+        "column": "cp_catalog_page_id",
+        "min": "AAAAAAAAAAABAAAA",
+        "max": "AAAAAAAAPPPBAAAA",
+        "distinct_count": 11718,
+        "null_count": 0
+      },
+      {
+        "column": "cp_start_date_sk",
+        "min": "2450815",
+        "max": "2453005",
+        "distinct_count": 91,
+        "null_count": 101
+      },
+      {
+        "column": "cp_end_date_sk",
+        "min": "2450844",
+        "max": "2453186",
+        "distinct_count": 97,
+        "null_count": 108
+      },
+      {
+        "column": "cp_department",
+        "min": "DEPARTMENT",
+        "max": "DEPARTMENT",
+        "distinct_count": 1,
+        "null_count": 102
+      },
+      {
+        "column": "cp_catalog_number",
+        "min": "1",
+        "max": "109",
+        "distinct_count": 109,
+        "null_count": 120
+      },
+      {
+        "column": "cp_catalog_page_number",
+        "min": "1",
+        "max": "108",
+        "distinct_count": 108,
+        "null_count": 104
+      },
+      {
+        "column": "cp_description",
+        "min": "A bit important centres obtain so letters. Very, thin musicians require ",
+        "max": "Youngsters must provide other, intermediate clouds. Yesterday whole cars h",
+        "distinct_count": 11602,
+        "null_count": 116
+      },
+      {
+        "column": "cp_type",
+        "min": "bi-annual",
+        "max": "quarterly",
+        "distinct_count": 3,
+        "null_count": 109
+      }
+    ]
+  },
+  {
+    "table_name": "catalog_returns",
+    "row_count": 576387,
+    "columns": [
+      {
+        "column": "cr_returned_date_sk",
+        "min": "2450829",
+        "max": "2452919",
+        "distinct_count": 2077,
+        "null_count": 0
+      },
+      {
+        "column": "cr_returned_time_sk",
+        "min": "0",
+        "max": "86399",
+        "distinct_count": 84354,
+        "null_count": 0
+      },
+      {
+        "column": "cr_item_sk",
+        "min": "1",
+        "max": "46000",
+        "distinct_count": 45959,
+        "null_count": 0
+      },
+      {
+        "column": "cr_refunded_customer_sk",
+        "min": "1",
+        "max": "232998",
+        "distinct_count": 185957,
+        "null_count": 11539
+      },
+      {
+        "column": "cr_refunded_cdemo_sk",
+        "min": "5",
+        "max": "1920795",
+        "distinct_count": 338398,
+        "null_count": 11514
+      },
+      {
+        "column": "cr_refunded_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 11610
+      },
+      {
+        "column": "cr_refunded_addr_sk",
+        "min": "2",
+        "max": "116000",
+        "distinct_count": 111366,
+        "null_count": 11573
+      },
+      {
+        "column": "cr_returning_customer_sk",
+        "min": "1",
+        "max": "233000",
+        "distinct_count": 212317,
+        "null_count": 11497
+      },
+      {
+        "column": "cr_returning_cdemo_sk",
+        "min": "7",
+        "max": "1920794",
+        "distinct_count": 487515,
+        "null_count": 11540
+      },
+      {
+        "column": "cr_returning_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 11525
+      },
+      {
+        "column": "cr_returning_addr_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 115135,
+        "null_count": 11563
+      },
+      {
+        "column": "cr_call_center_sk",
+        "min": "1",
+        "max": "12",
+        "distinct_count": 12,
+        "null_count": 11614
+      },
+      {
+        "column": "cr_catalog_page_sk",
+        "min": "1",
+        "max": "9828",
+        "distinct_count": 6588,
+        "null_count": 11559
+      },
+      {
+        "column": "cr_ship_mode_sk",
+        "min": "1",
+        "max": "20",
+        "distinct_count": 20,
+        "null_count": 11430
+      },
+      {
+        "column": "cr_warehouse_sk",
+        "min": "1",
+        "max": "6",
+        "distinct_count": 6,
+        "null_count": 11553
+      },
+      {
+        "column": "cr_reason_sk",
+        "min": "1",
+        "max": "38",
+        "distinct_count": 38,
+        "null_count": 11449
+      },
+      {
+        "column": "cr_order_number",
+        "min": "2",
+        "max": "640000",
+        "distinct_count": 377617,
+        "null_count": 0
+      },
+      {
+        "column": "cr_return_quantity",
+        "min": "1",
+        "max": "100",
+        "distinct_count": 100,
+        "null_count": 11381
+      },
+      {
+        "column": "cr_return_amount",
+        "min": "0.00",
+        "max": "24615.00",
+        "distinct_count": 189648,
+        "null_count": 11546
+      },
+      {
+        "column": "cr_return_tax",
+        "min": "0.00",
+        "max": "2179.27",
+        "distinct_count": 45543,
+        "null_count": 11472
+      },
+      {
+        "column": "cr_return_amt_inc_tax",
+        "min": "0.00",
+        "max": "26393.46",
+        "distinct_count": 242185,
+        "null_count": 11539
+      },
+      {
+        "column": "cr_fee",
+        "min": "0.50",
+        "max": "100.00",
+        "distinct_count": 9951,
+        "null_count": 11654
+      },
+      {
+        "column": "cr_return_ship_cost",
+        "min": "0.00",
+        "max": "13047.30",
+        "distinct_count": 133362,
+        "null_count": 11499
+      },
+      {
+        "column": "cr_refunded_cash",
+        "min": "0.00",
+        "max": "22876.48",
+        "distinct_count": 171067,
+        "null_count": 11570
+      },
+      {
+        "column": "cr_reversed_charge",
+        "min": "0.00",
+        "max": "19468.34",
+        "distinct_count": 121202,
+        "null_count": 11555
+      },
+      {
+        "column": "cr_store_credit",
+        "min": "0.00",
+        "max": "17686.23",
+        "distinct_count": 120082,
+        "null_count": 11673
+      },
+      {
+        "column": "cr_net_loss",
+        "min": "0.50",
+        "max": "13150.99",
+        "distinct_count": 193688,
+        "null_count": 11700
+      }
+    ]
+  },
+  {
+    "table_name": "catalog_sales",
+    "row_count": 5759989,
+    "columns": [
+      {
+        "column": "cs_sold_date_sk",
+        "min": "2450815",
+        "max": "2452653",
+        "distinct_count": 1835,
+        "null_count": 28743
+      },
+      {
+        "column": "cs_sold_time_sk",
+        "min": "0",
+        "max": "86399",
+        "distinct_count": 84784,
+        "null_count": 28839
+      },
+      {
+        "column": "cs_ship_date_sk",
+        "min": "2450817",
+        "max": "2452743",
+        "distinct_count": 1927,
+        "null_count": 28742
+      },
+      {
+        "column": "cs_bill_customer_sk",
+        "min": "1",
+        "max": "232998",
+        "distinct_count": 218093,
+        "null_count": 28840
+      },
+      {
+        "column": "cs_bill_cdemo_sk",
+        "min": "5",
+        "max": "1920795",
+        "distinct_count": 543418,
+        "null_count": 28697
+      },
+      {
+        "column": "cs_bill_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 28637
+      },
+      {
+        "column": "cs_bill_addr_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 115556,
+        "null_count": 28651
+      },
+      {
+        "column": "cs_ship_customer_sk",
+        "min": "1",
+        "max": "233000",
+        "distinct_count": 218079,
+        "null_count": 29047
+      },
+      {
+        "column": "cs_ship_cdemo_sk",
+        "min": "4",
+        "max": "1920795",
+        "distinct_count": 543598,
+        "null_count": 28794
+      },
+      {
+        "column": "cs_ship_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 28765
+      },
+      {
+        "column": "cs_ship_addr_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 115521,
+        "null_count": 28723
+      },
+      {
+        "column": "cs_call_center_sk",
+        "min": "1",
+        "max": "12",
+        "distinct_count": 12,
+        "null_count": 28666
+      },
+      {
+        "column": "cs_catalog_page_sk",
+        "min": "1",
+        "max": "9828",
+        "distinct_count": 6588,
+        "null_count": 28775
+      },
+      {
+        "column": "cs_ship_mode_sk",
+        "min": "1",
+        "max": "20",
+        "distinct_count": 20,
+        "null_count": 28828
+      },
+      {
+        "column": "cs_warehouse_sk",
+        "min": "1",
+        "max": "6",
+        "distinct_count": 6,
+        "null_count": 28700
+      },
+      {
+        "column": "cs_item_sk",
+        "min": "1",
+        "max": "46000",
+        "distinct_count": 46000,
+        "null_count": 0
+      },
+      {
+        "column": "cs_promo_sk",
+        "min": "1",
+        "max": "366",
+        "distinct_count": 366,
+        "null_count": 28725
+      },
+      {
+        "column": "cs_order_number",
+        "min": "1",
+        "max": "640000",
+        "distinct_count": 640000,
+        "null_count": 0
+      },
+      {
+        "column": "cs_quantity",
+        "min": "1",
+        "max": "100",
+        "distinct_count": 100,
+        "null_count": 28536
+      },
+      {
+        "column": "cs_wholesale_cost",
+        "min": "1.00",
+        "max": "100.00",
+        "distinct_count": 9901,
+        "null_count": 28657
+      },
+      {
+        "column": "cs_list_price",
+        "min": "1.00",
+        "max": "300.00",
+        "distinct_count": 29756,
+        "null_count": 28746
+      },
+      {
+        "column": "cs_sales_price",
+        "min": "0.00",
+        "max": "297.83",
+        "distinct_count": 27993,
+        "null_count": 28671
+      },
+      {
+        "column": "cs_ext_discount_amt",
+        "min": "0.00",
+        "max": "29302.00",
+        "distinct_count": 630454,
+        "null_count": 28870
+      },
+      {
+        "column": "cs_ext_sales_price",
+        "min": "0.00",
+        "max": "28846.00",
+        "distinct_count": 630104,
+        "null_count": 28561
+      },
+      {
+        "column": "cs_ext_wholesale_cost",
+        "min": "1.00",
+        "max": "10000.00",
+        "distinct_count": 392592,
+        "null_count": 28899
+      },
+      {
+        "column": "cs_ext_list_price",
+        "min": "1.00",
+        "max": "29976.00",
+        "distinct_count": 889127,
+        "null_count": 28763
+      },
+      {
+        "column": "cs_ext_tax",
+        "min": "0.00",
+        "max": "2489.54",
+        "distinct_count": 118969,
+        "null_count": 28584
+      },
+      {
+        "column": "cs_coupon_amt",
+        "min": "0.00",
+        "max": "26641.48",
+        "distinct_count": 350503,
+        "null_count": 28578
+      },
+      {
+        "column": "cs_ext_ship_cost",
+        "min": "0.00",
+        "max": "14743.00",
+        "distinct_count": 374317,
+        "null_count": 28791
+      },
+      {
+        "column": "cs_net_paid",
+        "min": "0.00",
+        "max": "28767.00",
+        "distinct_count": 723741,
+        "null_count": 28845
+      },
+      {
+        "column": "cs_net_paid_inc_tax",
+        "min": "0.00",
+        "max": "30857.11",
+        "distinct_count": 974189,
+        "null_count": 28813
+      },
+      {
+        "column": "cs_net_paid_inc_ship",
+        "min": "0.00",
+        "max": "42518.28",
+        "distinct_count": 962023,
+        "null_count": 0
+      },
+      {
+        "column": "cs_net_paid_inc_ship_tax",
+        "min": "0.00",
+        "max": "43919.20",
+        "distinct_count": 1286858,
+        "null_count": 0
+      },
+      {
+        "column": "cs_net_profit",
+        "min": "-9931.55",
+        "max": "19006.02",
+        "distinct_count": 876917,
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "table_name": "customer",
+    "row_count": 233000,
+    "columns": [
+      {
+        "column": "c_customer_sk",
+        "min": "1",
+        "max": "233000",
+        "distinct_count": 233000,
+        "null_count": 0
+      },
+      {
+        "column": "c_customer_id",
+        "min": "AAAAAAAAAAAABAAA",
+        "max": "AAAAAAAAPPPPCAAA",
+        "distinct_count": 233000,
+        "null_count": 0
+      },
+      {
+        "column": "c_current_cdemo_sk",
+        "min": "4",
+        "max": "1920791",
+        "distinct_count": 212236,
+        "null_count": 8067
+      },
+      {
+        "column": "c_current_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 8129
+      },
+      {
+        "column": "c_current_addr_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 100494,
+        "null_count": 0
+      },
+      {
+        "column": "c_first_shipto_date_sk",
+        "min": "2449028",
+        "max": "2452678",
+        "distinct_count": 3651,
+        "null_count": 8200
+      },
+      {
+        "column": "c_first_sales_date_sk",
+        "min": "2448998",
+        "max": "2452648",
+        "distinct_count": 3651,
+        "null_count": 8175
+      },
+      {
+        "column": "c_salutation",
+        "min": "Dr.",
+        "max": "Sir",
+        "distinct_count": 6,
+        "null_count": 8100
+      },
+      {
+        "column": "c_first_name",
+        "min": "Aaron",
+        "max": "Zulma",
+        "distinct_count": 4789,
+        "null_count": 8142
+      },
+      {
+        "column": "c_last_name",
+        "min": "Aaron",
+        "max": "Zuniga",
+        "distinct_count": 5000,
+        "null_count": 8184
+      },
+      {
+        "column": "c_preferred_cust_flag",
+        "min": "N",
+        "max": "Y",
+        "distinct_count": 2,
+        "null_count": 8113
+      },
+      {
+        "column": "c_birth_day",
+        "min": "1",
+        "max": "31",
+        "distinct_count": 31,
+        "null_count": 8252
+      },
+      {
+        "column": "c_birth_month",
+        "min": "1",
+        "max": "12",
+        "distinct_count": 12,
+        "null_count": 8143
+      },
+      {
+        "column": "c_birth_year",
+        "min": "1924",
+        "max": "1992",
+        "distinct_count": 69,
+        "null_count": 8156
+      },
+      {
+        "column": "c_birth_country",
+        "min": "AFGHANISTAN",
+        "max": "ZIMBABWE",
+        "distinct_count": 211,
+        "null_count": 8158
+      },
+      {
+        "column": "c_login",
+        "min": "",
+        "max": "",
+        "distinct_count": 1,
+        "null_count": 8151
+      },
+      {
+        "column": "c_email_address",
+        "min": "Aaron.Abbott@P3l0gB.edu",
+        "max": "Zulma.Thomas@49I0qaUrqjTuU.com",
+        "distinct_count": 224750,
+        "null_count": 8247
+      },
+      {
+        "column": "c_last_review_date_sk",
+        "min": "2452283",
+        "max": "2452648",
+        "distinct_count": 366,
+        "null_count": 8200
+      }
+    ]
+  },
+  {
+    "table_name": "customer_address",
+    "row_count": 116000,
+    "columns": [
+      {
+        "column": "ca_address_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 116000,
+        "null_count": 0
+      },
+      {
+        "column": "ca_address_id",
+        "min": "AAAAAAAAAAAABAAA",
+        "max": "AAAAAAAAPPPPAAAA",
+        "distinct_count": 116000,
+        "null_count": 0
+      },
+      {
+        "column": "ca_street_number",
+        "min": "1",
+        "max": "999",
+        "distinct_count": 1000,
+        "null_count": 3512
+      },
+      {
+        "column": "ca_street_name",
+        "min": "10th ",
+        "max": "Woodland Woodland",
+        "distinct_count": 7689,
+        "null_count": 3450
+      },
+      {
+        "column": "ca_street_type",
+        "min": "Ave",
+        "max": "Wy",
+        "distinct_count": 20,
+        "null_count": 3402
+      },
+      {
+        "column": "ca_suite_number",
+        "min": "Suite 0",
+        "max": "Suite Y",
+        "distinct_count": 75,
+        "null_count": 3472
+      },
+      {
+        "column": "ca_city",
+        "min": "Aberdeen",
+        "max": "Youngstown",
+        "distinct_count": 868,
+        "null_count": 3497
+      },
+      {
+        "column": "ca_county",
+        "min": "Abbeville County",
+        "max": "Ziebach County",
+        "distinct_count": 1846,
+        "null_count": 3445
+      },
+      {
+        "column": "ca_state",
+        "min": "AK",
+        "max": "WY",
+        "distinct_count": 51,
+        "null_count": 3480
+      },
+      {
+        "column": "ca_zip",
+        "min": "00601",
+        "max": "99981",
+        "distinct_count": 4542,
+        "null_count": 3530
+      },
+      {
+        "column": "ca_country",
+        "min": "United States",
+        "max": "United States",
+        "distinct_count": 1,
+        "null_count": 3529
+      },
+      {
+        "column": "ca_gmt_offset",
+        "min": "-10.00",
+        "max": "-5.00",
+        "distinct_count": 6,
+        "null_count": 3499
+      },
+      {
+        "column": "ca_location_type",
+        "min": "apartment",
+        "max": "single family",
+        "distinct_count": 3,
+        "null_count": 3417
+      }
+    ]
+  },
+  {
+    "table_name": "customer_demographics",
+    "row_count": 1920800,
+    "columns": [
+      {
+        "column": "cd_demo_sk",
+        "min": "1",
+        "max": "1920800",
+        "distinct_count": 1920800,
+        "null_count": 0
+      },
+      {
+        "column": "cd_gender",
+        "min": "F",
+        "max": "M",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "cd_marital_status",
+        "min": "D",
+        "max": "W",
+        "distinct_count": 5,
+        "null_count": 0
+      },
+      {
+        "column": "cd_education_status",
+        "min": "2 yr Degree",
+        "max": "Unknown",
+        "distinct_count": 7,
+        "null_count": 0
+      },
+      {
+        "column": "cd_purchase_estimate",
+        "min": "500",
+        "max": "10000",
+        "distinct_count": 20,
+        "null_count": 0
+      },
+      {
+        "column": "cd_credit_rating",
+        "min": "Good",
+        "max": "Unknown",
+        "distinct_count": 4,
+        "null_count": 0
+      },
+      {
+        "column": "cd_dep_count",
+        "min": "0",
+        "max": "6",
+        "distinct_count": 7,
+        "null_count": 0
+      },
+      {
+        "column": "cd_dep_employed_count",
+        "min": "0",
+        "max": "6",
+        "distinct_count": 7,
+        "null_count": 0
+      },
+      {
+        "column": "cd_dep_college_count",
+        "min": "0",
+        "max": "6",
+        "distinct_count": 7,
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "table_name": "date_dim",
+    "row_count": 73049,
+    "columns": [
+      {
+        "column": "d_date_sk",
+        "min": "2415022",
+        "max": "2488070",
+        "distinct_count": 73049,
+        "null_count": 0
+      },
+      {
+        "column": "d_date_id",
+        "min": "AAAAAAAAAAAAFCAA",
+        "max": "AAAAAAAAPPPPECAA",
+        "distinct_count": 73049,
+        "null_count": 0
+      },
+      {
+        "column": "d_date",
+        "min": "1900-01-02",
+        "max": "2100-01-01",
+        "distinct_count": 73049,
+        "null_count": 0
+      },
+      {
+        "column": "d_month_seq",
+        "min": "0",
+        "max": "2400",
+        "distinct_count": 2401,
+        "null_count": 0
+      },
+      {
+        "column": "d_week_seq",
+        "min": "1",
+        "max": "10436",
+        "distinct_count": 10436,
+        "null_count": 0
+      },
+      {
+        "column": "d_quarter_seq",
+        "min": "1",
+        "max": "801",
+        "distinct_count": 801,
+        "null_count": 0
+      },
+      {
+        "column": "d_year",
+        "min": "1900",
+        "max": "2100",
+        "distinct_count": 201,
+        "null_count": 0
+      },
+      {
+        "column": "d_dow",
+        "min": "0",
+        "max": "6",
+        "distinct_count": 7,
+        "null_count": 0
+      },
+      {
+        "column": "d_moy",
+        "min": "1",
+        "max": "12",
+        "distinct_count": 12,
+        "null_count": 0
+      },
+      {
+        "column": "d_dom",
+        "min": "1",
+        "max": "31",
+        "distinct_count": 31,
+        "null_count": 0
+      },
+      {
+        "column": "d_qoy",
+        "min": "1",
+        "max": "4",
+        "distinct_count": 4,
+        "null_count": 0
+      },
+      {
+        "column": "d_fy_year",
+        "min": "1900",
+        "max": "2100",
+        "distinct_count": 201,
+        "null_count": 0
+      },
+      {
+        "column": "d_fy_quarter_seq",
+        "min": "1",
+        "max": "801",
+        "distinct_count": 801,
+        "null_count": 0
+      },
+      {
+        "column": "d_fy_week_seq",
+        "min": "1",
+        "max": "10436",
+        "distinct_count": 10436,
+        "null_count": 0
+      },
+      {
+        "column": "d_day_name",
+        "min": "Friday",
+        "max": "Wednesday",
+        "distinct_count": 7,
+        "null_count": 0
+      },
+      {
+        "column": "d_quarter_name",
+        "min": "1900Q1",
+        "max": "2100Q1",
+        "distinct_count": 801,
+        "null_count": 0
+      },
+      {
+        "column": "d_holiday",
+        "min": "N",
+        "max": "Y",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "d_weekend",
+        "min": "N",
+        "max": "Y",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "d_following_holiday",
+        "min": "N",
+        "max": "Y",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "d_first_dom",
+        "min": "2415021",
+        "max": "2488070",
+        "distinct_count": 2401,
+        "null_count": 0
+      },
+      {
+        "column": "d_last_dom",
+        "min": "2415020",
+        "max": "2488372",
+        "distinct_count": 2401,
+        "null_count": 0
+      },
+      {
+        "column": "d_same_day_ly",
+        "min": "2414657",
+        "max": "2487705",
+        "distinct_count": 73000,
+        "null_count": 0
+      },
+      {
+        "column": "d_same_day_lq",
+        "min": "2414930",
+        "max": "2487978",
+        "distinct_count": 72698,
+        "null_count": 0
+      },
+      {
+        "column": "d_current_day",
+        "min": "N",
+        "max": "N",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "d_current_week",
+        "min": "N",
+        "max": "N",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "d_current_month",
+        "min": "N",
+        "max": "Y",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "d_current_quarter",
+        "min": "N",
+        "max": "Y",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "d_current_year",
+        "min": "N",
+        "max": "Y",
+        "distinct_count": 2,
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "table_name": "household_demographics",
+    "row_count": 7200,
+    "columns": [
+      {
+        "column": "hd_demo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 0
+      },
+      {
+        "column": "hd_income_band_sk",
+        "min": "1",
+        "max": "20",
+        "distinct_count": 20,
+        "null_count": 0
+      },
+      {
+        "column": "hd_buy_potential",
+        "min": "0-500",
+        "max": "Unknown",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "hd_dep_count",
+        "min": "0",
+        "max": "9",
+        "distinct_count": 10,
+        "null_count": 0
+      },
+      {
+        "column": "hd_vehicle_count",
+        "min": "-1",
+        "max": "4",
+        "distinct_count": 6,
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "table_name": "income_band",
+    "row_count": 20,
+    "columns": [
+      {
+        "column": "ib_income_band_sk",
+        "min": "1",
+        "max": "20",
+        "distinct_count": 20,
+        "null_count": 0
+      },
+      {
+        "column": "ib_lower_bound",
+        "min": "0",
+        "max": "190001",
+        "distinct_count": 20,
+        "null_count": 0
+      },
+      {
+        "column": "ib_upper_bound",
+        "min": "10000",
+        "max": "200000",
+        "distinct_count": 20,
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "table_name": "inventory",
+    "row_count": 36019566,
+    "columns": [
+      {
+        "column": "inv_date_sk",
+        "min": "2450815",
+        "max": "2452635",
+        "distinct_count": 261,
+        "null_count": 0
+      },
+      {
+        "column": "inv_item_sk",
+        "min": "1",
+        "max": "46000",
+        "distinct_count": 46000,
+        "null_count": 0
+      },
+      {
+        "column": "inv_warehouse_sk",
+        "min": "1",
+        "max": "6",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "inv_quantity_on_hand",
+        "min": "0",
+        "max": "1000",
+        "distinct_count": 1001,
+        "null_count": 1802362
+      }
+    ]
+  },
+  {
+    "table_name": "item",
+    "row_count": 46000,
+    "columns": [
+      {
+        "column": "i_item_sk",
+        "min": "1",
+        "max": "46000",
+        "distinct_count": 46000,
+        "null_count": 0
+      },
+      {
+        "column": "i_item_id",
+        "min": "AAAAAAAAAAABAAAA",
+        "max": "AAAAAAAAPPPKAAAA",
+        "distinct_count": 23001,
+        "null_count": 0
+      },
+      {
+        "column": "i_rec_start_date",
+        "min": "1997-10-27",
+        "max": "2001-10-27",
+        "distinct_count": 4,
+        "null_count": 109
+      },
+      {
+        "column": "i_rec_end_date",
+        "min": "1999-10-27",
+        "max": "2001-10-26",
+        "distinct_count": 3,
+        "null_count": 23000
+      },
+      {
+        "column": "i_item_desc",
+        "min": "A",
+        "max": "Youngsters participate s",
+        "distinct_count": 34187,
+        "null_count": 110
+      },
+      {
+        "column": "i_current_price",
+        "min": "0.09",
+        "max": "99.99",
+        "distinct_count": 4722,
+        "null_count": 121
+      },
+      {
+        "column": "i_wholesale_cost",
+        "min": "0.02",
+        "max": "87.71",
+        "distinct_count": 3399,
+        "null_count": 109
+      },
+      {
+        "column": "i_brand_id",
+        "min": "1001001",
+        "max": "10016017",
+        "distinct_count": 952,
+        "null_count": 113
+      },
+      {
+        "column": "i_brand",
+        "min": "amalgamalg #1",
+        "max": "univunivamalg #9",
+        "distinct_count": 712,
+        "null_count": 104
+      },
+      {
+        "column": "i_class_id",
+        "min": "1",
+        "max": "16",
+        "distinct_count": 16,
+        "null_count": 102
+      },
+      {
+        "column": "i_class",
+        "min": "accent",
+        "max": "womens watch",
+        "distinct_count": 99,
+        "null_count": 119
+      },
+      {
+        "column": "i_category_id",
+        "min": "1",
+        "max": "10",
+        "distinct_count": 10,
+        "null_count": 114
+      },
+      {
+        "column": "i_category",
+        "min": "Books",
+        "max": "Women",
+        "distinct_count": 10,
+        "null_count": 102
+      },
+      {
+        "column": "i_manufact_id",
+        "min": "1",
+        "max": "1000",
+        "distinct_count": 1000,
+        "null_count": 113
+      },
+      {
+        "column": "i_manufact",
+        "min": "able",
+        "max": "pripripri",
+        "distinct_count": 1000,
+        "null_count": 123
+      },
+      {
+        "column": "i_size",
+        "min": "N/A",
+        "max": "small",
+        "distinct_count": 7,
+        "null_count": 116
+      },
+      {
+        "column": "i_formulation",
+        "min": "00002peru02944864464",
+        "max": "yellow98525476168526",
+        "distinct_count": 34477,
+        "null_count": 117
+      },
+      {
+        "column": "i_color",
+        "min": "almond",
+        "max": "yellow",
+        "distinct_count": 92,
+        "null_count": 123
+      },
+      {
+        "column": "i_units",
+        "min": "Box",
+        "max": "Unknown",
+        "distinct_count": 21,
+        "null_count": 112
+      },
+      {
+        "column": "i_container",
+        "min": "Unknown",
+        "max": "Unknown",
+        "distinct_count": 1,
+        "null_count": 113
+      },
+      {
+        "column": "i_manager_id",
+        "min": "1",
+        "max": "100",
+        "distinct_count": 100,
+        "null_count": 116
+      },
+      {
+        "column": "i_product_name",
+        "min": "able",
+        "max": "pripripripripri",
+        "distinct_count": 45897,
+        "null_count": 103
+      }
+    ]
+  },
+  {
+    "table_name": "promotion",
+    "row_count": 366,
+    "columns": [
+      {
+        "column": "p_promo_sk",
+        "min": "1",
+        "max": "366",
+        "distinct_count": 366,
+        "null_count": 0
+      },
+      {
+        "column": "p_promo_id",
+        "min": "AAAAAAAAAABAAAAA",
+        "max": "AAAAAAAAPPAAAAAA",
+        "distinct_count": 366,
+        "null_count": 0
+      },
+      {
+        "column": "p_start_date_sk",
+        "min": "2450100",
+        "max": "2450913",
+        "distinct_count": 298,
+        "null_count": 7
+      },
+      {
+        "column": "p_end_date_sk",
+        "min": "2450132",
+        "max": "2450955",
+        "distinct_count": 286,
+        "null_count": 6
+      },
+      {
+        "column": "p_item_sk",
+        "min": "217",
+        "max": "45832",
+        "distinct_count": 357,
+        "null_count": 7
+      },
+      {
+        "column": "p_cost",
+        "min": "1000.00",
+        "max": "1000.00",
+        "distinct_count": 1,
+        "null_count": 7
+      },
+      {
+        "column": "p_response_target",
+        "min": "1",
+        "max": "1",
+        "distinct_count": 1,
+        "null_count": 8
+      },
+      {
+        "column": "p_promo_name",
+        "min": "able",
+        "max": "pri",
+        "distinct_count": 10,
+        "null_count": 7
+      },
+      {
+        "column": "p_channel_dmail",
+        "min": "N",
+        "max": "Y",
+        "distinct_count": 2,
+        "null_count": 6
+      },
+      {
+        "column": "p_channel_email",
+        "min": "N",
+        "max": "N",
+        "distinct_count": 1,
+        "null_count": 5
+      },
+      {
+        "column": "p_channel_catalog",
+        "min": "N",
+        "max": "N",
+        "distinct_count": 1,
+        "null_count": 5
+      },
+      {
+        "column": "p_channel_tv",
+        "min": "N",
+        "max": "N",
+        "distinct_count": 1,
+        "null_count": 6
+      },
+      {
+        "column": "p_channel_radio",
+        "min": "N",
+        "max": "N",
+        "distinct_count": 1,
+        "null_count": 6
+      },
+      {
+        "column": "p_channel_press",
+        "min": "N",
+        "max": "N",
+        "distinct_count": 1,
+        "null_count": 8
+      },
+      {
+        "column": "p_channel_event",
+        "min": "N",
+        "max": "N",
+        "distinct_count": 1,
+        "null_count": 5
+      },
+      {
+        "column": "p_channel_demo",
+        "min": "N",
+        "max": "N",
+        "distinct_count": 1,
+        "null_count": 3
+      },
+      {
+        "column": "p_channel_details",
+        "min": "About final properties receive. Ach",
+        "max": "Young families act. Most full prizes avert eastern glasses",
+        "distinct_count": 364,
+        "null_count": 2
+      },
+      {
+        "column": "p_purpose",
+        "min": "Unknown",
+        "max": "Unknown",
+        "distinct_count": 1,
+        "null_count": 5
+      },
+      {
+        "column": "p_discount_active",
+        "min": "N",
+        "max": "N",
+        "distinct_count": 1,
+        "null_count": 7
+      }
+    ]
+  },
+  {
+    "table_name": "reason",
+    "row_count": 38,
+    "columns": [
+      {
+        "column": "r_reason_sk",
+        "min": "1",
+        "max": "38",
+        "distinct_count": 38,
+        "null_count": 0
+      },
+      {
+        "column": "r_reason_id",
+        "min": "AAAAAAAAABAAAAAA",
+        "max": "AAAAAAAAPBAAAAAA",
+        "distinct_count": 38,
+        "null_count": 0
+      },
+      {
+        "column": "r_reason_desc",
+        "min": "Did not fit",
+        "max": "unauthoized purchase",
+        "distinct_count": 37,
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "table_name": "ship_mode",
+    "row_count": 20,
+    "columns": [
+      {
+        "column": "sm_ship_mode_sk",
+        "min": "1",
+        "max": "20",
+        "distinct_count": 20,
+        "null_count": 0
+      },
+      {
+        "column": "sm_ship_mode_id",
+        "min": "AAAAAAAAABAAAAAA",
+        "max": "AAAAAAAAPAAAAAAA",
+        "distinct_count": 20,
+        "null_count": 0
+      },
+      {
+        "column": "sm_type",
+        "min": "EXPRESS",
+        "max": "TWO DAY",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "sm_code",
+        "min": "AIR",
+        "max": "SURFACE",
+        "distinct_count": 4,
+        "null_count": 0
+      },
+      {
+        "column": "sm_carrier",
+        "min": "AIRBORNE",
+        "max": "ZOUROS",
+        "distinct_count": 20,
+        "null_count": 0
+      },
+      {
+        "column": "sm_contract",
+        "min": "2mM8l",
+        "max": "yVfotg7Tio3MVhBg6Bkn",
+        "distinct_count": 20,
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "table_name": "store",
+    "row_count": 42,
+    "columns": [
+      {
+        "column": "s_store_sk",
+        "min": "1",
+        "max": "42",
+        "distinct_count": 42,
+        "null_count": 0
+      },
+      {
+        "column": "s_store_id",
+        "min": "AAAAAAAAABAAAAAA",
+        "max": "AAAAAAAAPBAAAAAA",
+        "distinct_count": 21,
+        "null_count": 0
+      },
+      {
+        "column": "s_rec_start_date",
+        "min": "1997-03-13",
+        "max": "2001-03-13",
+        "distinct_count": 4,
+        "null_count": 1
+      },
+      {
+        "column": "s_rec_end_date",
+        "min": "1999-03-13",
+        "max": "2001-03-12",
+        "distinct_count": 3,
+        "null_count": 21
+      },
+      {
+        "column": "s_closed_date_sk",
+        "min": "2450867",
+        "max": "2451267",
+        "distinct_count": 7,
+        "null_count": 32
+      },
+      {
+        "column": "s_store_name",
+        "min": "able",
+        "max": "pri",
+        "distinct_count": 10,
+        "null_count": 0
+      },
+      {
+        "column": "s_number_employees",
+        "min": "200",
+        "max": "297",
+        "distinct_count": 28,
+        "null_count": 1
+      },
+      {
+        "column": "s_floor_space",
+        "min": "5219562",
+        "max": "9810608",
+        "distinct_count": 35,
+        "null_count": 1
+      },
+      {
+        "column": "s_hours",
+        "min": "8AM-12AM",
+        "max": "8AM-8AM",
+        "distinct_count": 3,
+        "null_count": 0
+      },
+      {
+        "column": "s_manager",
+        "min": "Alva Abner",
+        "max": "William Ward",
+        "distinct_count": 32,
+        "null_count": 1
+      },
+      {
+        "column": "s_market_id",
+        "min": "1",
+        "max": "10",
+        "distinct_count": 10,
+        "null_count": 0
+      },
+      {
+        "column": "s_geography_class",
+        "min": "Unknown",
+        "max": "Unknown",
+        "distinct_count": 1,
+        "null_count": 1
+      },
+      {
+        "column": "s_market_desc",
+        "min": "Afraid days divide for a computers; new concentrations ought to get completely limited, unique a",
+        "max": "Then superior page",
+        "distinct_count": 35,
+        "null_count": 1
+      },
+      {
+        "column": "s_market_manager",
+        "min": "Charles Bartley",
+        "max": "Thomas Pollack",
+        "distinct_count": 27,
+        "null_count": 1
+      },
+      {
+        "column": "s_division_id",
+        "min": "1",
+        "max": "1",
+        "distinct_count": 1,
+        "null_count": 1
+      },
+      {
+        "column": "s_division_name",
+        "min": "Unknown",
+        "max": "Unknown",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "s_company_id",
+        "min": "1",
+        "max": "1",
+        "distinct_count": 1,
+        "null_count": 1
+      },
+      {
+        "column": "s_company_name",
+        "min": "Unknown",
+        "max": "Unknown",
+        "distinct_count": 1,
+        "null_count": 1
+      },
+      {
+        "column": "s_street_number",
+        "min": "100",
+        "max": "902",
+        "distinct_count": 31,
+        "null_count": 0
+      },
+      {
+        "column": "s_street_name",
+        "min": "12th ",
+        "max": "Willow ",
+        "distinct_count": 38,
+        "null_count": 0
+      },
+      {
+        "column": "s_street_type",
+        "min": "Ave",
+        "max": "Wy",
+        "distinct_count": 17,
+        "null_count": 1
+      },
+      {
+        "column": "s_suite_number",
+        "min": "Suite 100",
+        "max": "Suite V",
+        "distinct_count": 32,
+        "null_count": 0
+      },
+      {
+        "column": "s_city",
+        "min": "Fairview",
+        "max": "Oak Grove",
+        "distinct_count": 3,
+        "null_count": 0
+      },
+      {
+        "column": "s_county",
+        "min": "Williamson County",
+        "max": "Williamson County",
+        "distinct_count": 1,
+        "null_count": 1
+      },
+      {
+        "column": "s_state",
+        "min": "TN",
+        "max": "TN",
+        "distinct_count": 1,
+        "null_count": 1
+      },
+      {
+        "column": "s_zip",
+        "min": "31904",
+        "max": "38370",
+        "distinct_count": 3,
+        "null_count": 0
+      },
+      {
+        "column": "s_country",
+        "min": "United States",
+        "max": "United States",
+        "distinct_count": 1,
+        "null_count": 1
+      },
+      {
+        "column": "s_gmt_offset",
+        "min": "-5.00",
+        "max": "-5.00",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "s_tax_percentage",
+        "min": "0.01",
+        "max": "0.11",
+        "distinct_count": 8,
+        "null_count": 1
+      }
+    ]
+  },
+  {
+    "table_name": "store_returns",
+    "row_count": 1151622,
+    "columns": [
+      {
+        "column": "sr_returned_date_sk",
+        "min": "2450820",
+        "max": "2452822",
+        "distinct_count": 2003,
+        "null_count": 40211
+      },
+      {
+        "column": "sr_return_time_sk",
+        "min": "28799",
+        "max": "61199",
+        "distinct_count": 32401,
+        "null_count": 40339
+      },
+      {
+        "column": "sr_item_sk",
+        "min": "1",
+        "max": "46000",
+        "distinct_count": 46000,
+        "null_count": 0
+      },
+      {
+        "column": "sr_customer_sk",
+        "min": "1",
+        "max": "233000",
+        "distinct_count": 225921,
+        "null_count": 40308
+      },
+      {
+        "column": "sr_cdemo_sk",
+        "min": "1",
+        "max": "1920800",
+        "distinct_count": 843762,
+        "null_count": 40282
+      },
+      {
+        "column": "sr_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 40467
+      },
+      {
+        "column": "sr_addr_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 115991,
+        "null_count": 40386
+      },
+      {
+        "column": "sr_store_sk",
+        "min": "1",
+        "max": "40",
+        "distinct_count": 21,
+        "null_count": 40776
+      },
+      {
+        "column": "sr_reason_sk",
+        "min": "1",
+        "max": "38",
+        "distinct_count": 38,
+        "null_count": 40220
+      },
+      {
+        "column": "sr_ticket_number",
+        "min": "1",
+        "max": "960000",
+        "distinct_count": 678797,
+        "null_count": 0
+      },
+      {
+        "column": "sr_return_quantity",
+        "min": "1",
+        "max": "100",
+        "distinct_count": 100,
+        "null_count": 40393
+      },
+      {
+        "column": "sr_return_amt",
+        "min": "0.00",
+        "max": "17913.58",
+        "distinct_count": 223206,
+        "null_count": 40535
+      },
+      {
+        "column": "sr_return_tax",
+        "min": "0.00",
+        "max": "1442.07",
+        "distinct_count": 45928,
+        "null_count": 40412
+      },
+      {
+        "column": "sr_return_amt_inc_tax",
+        "min": "0.00",
+        "max": "18630.12",
+        "distinct_count": 302873,
+        "null_count": 40443
+      },
+      {
+        "column": "sr_fee",
+        "min": "0.50",
+        "max": "100.00",
+        "distinct_count": 9951,
+        "null_count": 40391
+      },
+      {
+        "column": "sr_return_ship_cost",
+        "min": "0.00",
+        "max": "8841.64",
+        "distinct_count": 145788,
+        "null_count": 40452
+      },
+      {
+        "column": "sr_refunded_cash",
+        "min": "0.00",
+        "max": "15702.66",
+        "distinct_count": 207367,
+        "null_count": 40646
+      },
+      {
+        "column": "sr_reversed_charge",
+        "min": "0.00",
+        "max": "14474.13",
+        "distinct_count": 143666,
+        "null_count": 40527
+      },
+      {
+        "column": "sr_store_credit",
+        "min": "0.00",
+        "max": "14985.42",
+        "distinct_count": 142498,
+        "null_count": 40671
+      },
+      {
+        "column": "sr_net_loss",
+        "min": "0.54",
+        "max": "9396.29",
+        "distinct_count": 223849,
+        "null_count": 40599
+      }
+    ]
+  },
+  {
+    "table_name": "store_sales",
+    "row_count": 11519024,
+    "columns": [
+      {
+        "column": "ss_sold_date_sk",
+        "min": "2450816",
+        "max": "2452642",
+        "distinct_count": 1823,
+        "null_count": 519780
+      },
+      {
+        "column": "ss_sold_time_sk",
+        "min": "28800",
+        "max": "75599",
+        "distinct_count": 46800,
+        "null_count": 518880
+      },
+      {
+        "column": "ss_item_sk",
+        "min": "1",
+        "max": "46000",
+        "distinct_count": 46000,
+        "null_count": 0
+      },
+      {
+        "column": "ss_customer_sk",
+        "min": "1",
+        "max": "233000",
+        "distinct_count": 229225,
+        "null_count": 518285
+      },
+      {
+        "column": "ss_cdemo_sk",
+        "min": "1",
+        "max": "1920800",
+        "distinct_count": 755923,
+        "null_count": 518342
+      },
+      {
+        "column": "ss_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 518721
+      },
+      {
+        "column": "ss_addr_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 115982,
+        "null_count": 518958
+      },
+      {
+        "column": "ss_store_sk",
+        "min": "1",
+        "max": "40",
+        "distinct_count": 21,
+        "null_count": 518280
+      },
+      {
+        "column": "ss_promo_sk",
+        "min": "1",
+        "max": "366",
+        "distinct_count": 366,
+        "null_count": 517834
+      },
+      {
+        "column": "ss_ticket_number",
+        "min": "1",
+        "max": "960000",
+        "distinct_count": 960000,
+        "null_count": 0
+      },
+      {
+        "column": "ss_quantity",
+        "min": "1",
+        "max": "100",
+        "distinct_count": 100,
+        "null_count": 518418
+      },
+      {
+        "column": "ss_wholesale_cost",
+        "min": "1.00",
+        "max": "100.00",
+        "distinct_count": 9901,
+        "null_count": 519439
+      },
+      {
+        "column": "ss_list_price",
+        "min": "1.00",
+        "max": "200.00",
+        "distinct_count": 19736,
+        "null_count": 519183
+      },
+      {
+        "column": "ss_sales_price",
+        "min": "0.00",
+        "max": "199.96",
+        "distinct_count": 19378,
+        "null_count": 518650
+      },
+      {
+        "column": "ss_ext_discount_amt",
+        "min": "0.00",
+        "max": "17588.25",
+        "distinct_count": 402168,
+        "null_count": 518871
+      },
+      {
+        "column": "ss_ext_sales_price",
+        "min": "0.00",
+        "max": "19562.40",
+        "distinct_count": 556347,
+        "null_count": 518665
+      },
+      {
+        "column": "ss_ext_wholesale_cost",
+        "min": "1.00",
+        "max": "10000.00",
+        "distinct_count": 393166,
+        "null_count": 519049
+      },
+      {
+        "column": "ss_ext_list_price",
+        "min": "1.06",
+        "max": "19984.00",
+        "distinct_count": 715742,
+        "null_count": 519066
+      },
+      {
+        "column": "ss_ext_tax",
+        "min": "0.00",
+        "max": "1749.87",
+        "distinct_count": 101039,
+        "null_count": 519572
+      },
+      {
+        "column": "ss_coupon_amt",
+        "min": "0.00",
+        "max": "17588.25",
+        "distinct_count": 402044,
+        "null_count": 518315
+      },
+      {
+        "column": "ss_net_paid",
+        "min": "0.00",
+        "max": "19562.40",
+        "distinct_count": 685662,
+        "null_count": 518941
+      },
+      {
+        "column": "ss_net_paid_inc_tax",
+        "min": "0.00",
+        "max": "20818.08",
+        "distinct_count": 951434,
+        "null_count": 519648
+      },
+      {
+        "column": "ss_net_profit",
+        "min": "-9991.00",
+        "max": "9731.70",
+        "distinct_count": 873017,
+        "null_count": 519451
+      }
+    ]
+  },
+  {
+    "table_name": "time_dim",
+    "row_count": 86400,
+    "columns": [
+      {
+        "column": "t_time_sk",
+        "min": "0",
+        "max": "86399",
+        "distinct_count": 86400,
+        "null_count": 0
+      },
+      {
+        "column": "t_time_id",
+        "min": "AAAAAAAAAAAABAAA",
+        "max": "AAAAAAAAPPPPAAAA",
+        "distinct_count": 86400,
+        "null_count": 0
+      },
+      {
+        "column": "t_time",
+        "min": "0",
+        "max": "86399",
+        "distinct_count": 86400,
+        "null_count": 0
+      },
+      {
+        "column": "t_hour",
+        "min": "0",
+        "max": "23",
+        "distinct_count": 24,
+        "null_count": 0
+      },
+      {
+        "column": "t_minute",
+        "min": "0",
+        "max": "59",
+        "distinct_count": 60,
+        "null_count": 0
+      },
+      {
+        "column": "t_second",
+        "min": "0",
+        "max": "59",
+        "distinct_count": 60,
+        "null_count": 0
+      },
+      {
+        "column": "t_am_pm",
+        "min": "AM",
+        "max": "PM",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "t_shift",
+        "min": "first",
+        "max": "third",
+        "distinct_count": 3,
+        "null_count": 0
+      },
+      {
+        "column": "t_sub_shift",
+        "min": "afternoon",
+        "max": "night",
+        "distinct_count": 4,
+        "null_count": 0
+      },
+      {
+        "column": "t_meal_time",
+        "min": "",
+        "max": "lunch",
+        "distinct_count": 4,
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "table_name": "warehouse",
+    "row_count": 6,
+    "columns": [
+      {
+        "column": "w_warehouse_sk",
+        "min": "1",
+        "max": "6",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "w_warehouse_id",
+        "min": "AAAAAAAABAAAAAAA",
+        "max": "AAAAAAAAGAAAAAAA",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "w_warehouse_name",
+        "min": "Conventional childr",
+        "max": "Well local pr",
+        "distinct_count": 5,
+        "null_count": 1
+      },
+      {
+        "column": "w_warehouse_sq_ft",
+        "min": "138504",
+        "max": "977787",
+        "distinct_count": 5,
+        "null_count": 1
+      },
+      {
+        "column": "w_street_number",
+        "min": "368",
+        "max": "957",
+        "distinct_count": 5,
+        "null_count": 1
+      },
+      {
+        "column": "w_street_name",
+        "min": "6th ",
+        "max": "Wilson Elm",
+        "distinct_count": 5,
+        "null_count": 1
+      },
+      {
+        "column": "w_street_type",
+        "min": "Avenue",
+        "max": "Parkway",
+        "distinct_count": 4,
+        "null_count": 1
+      },
+      {
+        "column": "w_suite_number",
+        "min": "Suite 0",
+        "max": "Suite X",
+        "distinct_count": 5,
+        "null_count": 1
+      },
+      {
+        "column": "w_city",
+        "min": "Fairview",
+        "max": "Oak Grove",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "w_county",
+        "min": "Williamson County",
+        "max": "Williamson County",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "w_state",
+        "min": "TN",
+        "max": "TN",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "w_zip",
+        "min": "35709",
+        "max": "38370",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "w_country",
+        "min": "United States",
+        "max": "United States",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "w_gmt_offset",
+        "min": "-5.00",
+        "max": "-5.00",
+        "distinct_count": 1,
+        "null_count": 1
+      }
+    ]
+  },
+  {
+    "table_name": "web_page",
+    "row_count": 106,
+    "columns": [
+      {
+        "column": "wp_web_page_sk",
+        "min": "1",
+        "max": "106",
+        "distinct_count": 106,
+        "null_count": 0
+      },
+      {
+        "column": "wp_web_page_id",
+        "min": "AAAAAAAAABAAAAAA",
+        "max": "AAAAAAAAPEAAAAAA",
+        "distinct_count": 54,
+        "null_count": 0
+      },
+      {
+        "column": "wp_rec_start_date",
+        "min": "1997-09-03",
+        "max": "2001-09-03",
+        "distinct_count": 4,
+        "null_count": 0
+      },
+      {
+        "column": "wp_rec_end_date",
+        "min": "1999-09-03",
+        "max": "2001-09-02",
+        "distinct_count": 3,
+        "null_count": 53
+      },
+      {
+        "column": "wp_creation_date_sk",
+        "min": "2450807",
+        "max": "2450815",
+        "distinct_count": 9,
+        "null_count": 1
+      },
+      {
+        "column": "wp_access_date_sk",
+        "min": "2452548",
+        "max": "2452648",
+        "distinct_count": 61,
+        "null_count": 0
+      },
+      {
+        "column": "wp_autogen_flag",
+        "min": "N",
+        "max": "Y",
+        "distinct_count": 2,
+        "null_count": 0
+      },
+      {
+        "column": "wp_customer_sk",
+        "min": "5596",
+        "max": "226633",
+        "distinct_count": 22,
+        "null_count": 78
+      },
+      {
+        "column": "wp_url",
+        "min": "http://www.foo.com",
+        "max": "http://www.foo.com",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "wp_type",
+        "min": "ad",
+        "max": "welcome",
+        "distinct_count": 7,
+        "null_count": 1
+      },
+      {
+        "column": "wp_char_count",
+        "min": "508",
+        "max": "7046",
+        "distinct_count": 77,
+        "null_count": 1
+      },
+      {
+        "column": "wp_link_count",
+        "min": "2",
+        "max": "25",
+        "distinct_count": 24,
+        "null_count": 1
+      },
+      {
+        "column": "wp_image_count",
+        "min": "1",
+        "max": "7",
+        "distinct_count": 7,
+        "null_count": 1
+      },
+      {
+        "column": "wp_max_ad_count",
+        "min": "0",
+        "max": "4",
+        "distinct_count": 5,
+        "null_count": 1
+      }
+    ]
+  },
+  {
+    "table_name": "web_returns",
+    "row_count": 287478,
+    "columns": [
+      {
+        "column": "wr_returned_date_sk",
+        "min": "2450828",
+        "max": "2452994",
+        "distinct_count": 2149,
+        "null_count": 12898
+      },
+      {
+        "column": "wr_returned_time_sk",
+        "min": "0",
+        "max": "86398",
+        "distinct_count": 77728,
+        "null_count": 12976
+      },
+      {
+        "column": "wr_item_sk",
+        "min": "1",
+        "max": "46000",
+        "distinct_count": 45176,
+        "null_count": 0
+      },
+      {
+        "column": "wr_refunded_customer_sk",
+        "min": "4",
+        "max": "233000",
+        "distinct_count": 161340,
+        "null_count": 12913
+      },
+      {
+        "column": "wr_refunded_cdemo_sk",
+        "min": "24",
+        "max": "1920799",
+        "distinct_count": 255393,
+        "null_count": 12820
+      },
+      {
+        "column": "wr_refunded_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 12879
+      },
+      {
+        "column": "wr_refunded_addr_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 105002,
+        "null_count": 12758
+      },
+      {
+        "column": "wr_returning_customer_sk",
+        "min": "4",
+        "max": "233000",
+        "distinct_count": 161373,
+        "null_count": 12911
+      },
+      {
+        "column": "wr_returning_cdemo_sk",
+        "min": "24",
+        "max": "1920799",
+        "distinct_count": 255445,
+        "null_count": 12804
+      },
+      {
+        "column": "wr_returning_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 12887
+      },
+      {
+        "column": "wr_returning_addr_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 105008,
+        "null_count": 12853
+      },
+      {
+        "column": "wr_web_page_sk",
+        "min": "1",
+        "max": "106",
+        "distinct_count": 106,
+        "null_count": 12921
+      },
+      {
+        "column": "wr_reason_sk",
+        "min": "1",
+        "max": "38",
+        "distinct_count": 38,
+        "null_count": 12743
+      },
+      {
+        "column": "wr_order_number",
+        "min": "1",
+        "max": "240000",
+        "distinct_count": 169621,
+        "null_count": 0
+      },
+      {
+        "column": "wr_return_quantity",
+        "min": "1",
+        "max": "100",
+        "distinct_count": 100,
+        "null_count": 12770
+      },
+      {
+        "column": "wr_return_amt",
+        "min": "0.00",
+        "max": "24166.08",
+        "distinct_count": 126611,
+        "null_count": 12804
+      },
+      {
+        "column": "wr_return_tax",
+        "min": "0.00",
+        "max": "1939.03",
+        "distinct_count": 34568,
+        "null_count": 12878
+      },
+      {
+        "column": "wr_return_amt_inc_tax",
+        "min": "0.00",
+        "max": "25132.72",
+        "distinct_count": 154437,
+        "null_count": 12927
+      },
+      {
+        "column": "wr_fee",
+        "min": "0.50",
+        "max": "100.00",
+        "distinct_count": 9951,
+        "null_count": 12838
+      },
+      {
+        "column": "wr_return_ship_cost",
+        "min": "0.00",
+        "max": "13916.00",
+        "distinct_count": 93738,
+        "null_count": 12790
+      },
+      {
+        "column": "wr_refunded_cash",
+        "min": "0.00",
+        "max": "20416.66",
+        "distinct_count": 113398,
+        "null_count": 12803
+      },
+      {
+        "column": "wr_reversed_charge",
+        "min": "0.00",
+        "max": "15816.27",
+        "distinct_count": 81830,
+        "null_count": 12836
+      },
+      {
+        "column": "wr_account_credit",
+        "min": "0.00",
+        "max": "18582.91",
+        "distinct_count": 81083,
+        "null_count": 12893
+      },
+      {
+        "column": "wr_net_loss",
+        "min": "0.52",
+        "max": "14846.40",
+        "distinct_count": 131417,
+        "null_count": 12882
+      }
+    ]
+  },
+  {
+    "table_name": "web_sales",
+    "row_count": 2879360,
+    "columns": [
+      {
+        "column": "ws_sold_date_sk",
+        "min": "2450816",
+        "max": "2452642",
+        "distinct_count": 1823,
+        "null_count": 744
+      },
+      {
+        "column": "ws_sold_time_sk",
+        "min": "0",
+        "max": "86397",
+        "distinct_count": 75618,
+        "null_count": 716
+      },
+      {
+        "column": "ws_ship_date_sk",
+        "min": "2450817",
+        "max": "2452762",
+        "distinct_count": 1946,
+        "null_count": 701
+      },
+      {
+        "column": "ws_item_sk",
+        "min": "1",
+        "max": "46000",
+        "distinct_count": 46000,
+        "null_count": 0
+      },
+      {
+        "column": "ws_bill_customer_sk",
+        "min": "1",
+        "max": "233000",
+        "distinct_count": 149725,
+        "null_count": 679
+      },
+      {
+        "column": "ws_bill_cdemo_sk",
+        "min": "3",
+        "max": "1920798",
+        "distinct_count": 225911,
+        "null_count": 709
+      },
+      {
+        "column": "ws_bill_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 698
+      },
+      {
+        "column": "ws_bill_addr_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 101289,
+        "null_count": 681
+      },
+      {
+        "column": "ws_ship_customer_sk",
+        "min": "4",
+        "max": "233000",
+        "distinct_count": 149760,
+        "null_count": 699
+      },
+      {
+        "column": "ws_ship_cdemo_sk",
+        "min": "12",
+        "max": "1920783",
+        "distinct_count": 225664,
+        "null_count": 716
+      },
+      {
+        "column": "ws_ship_hdemo_sk",
+        "min": "1",
+        "max": "7200",
+        "distinct_count": 7200,
+        "null_count": 705
+      },
+      {
+        "column": "ws_ship_addr_sk",
+        "min": "1",
+        "max": "116000",
+        "distinct_count": 101286,
+        "null_count": 708
+      },
+      {
+        "column": "ws_web_page_sk",
+        "min": "1",
+        "max": "106",
+        "distinct_count": 106,
+        "null_count": 720
+      },
+      {
+        "column": "ws_web_site_sk",
+        "min": "1",
+        "max": "34",
+        "distinct_count": 34,
+        "null_count": 728
+      },
+      {
+        "column": "ws_ship_mode_sk",
+        "min": "1",
+        "max": "20",
+        "distinct_count": 20,
+        "null_count": 704
+      },
+      {
+        "column": "ws_warehouse_sk",
+        "min": "1",
+        "max": "6",
+        "distinct_count": 6,
+        "null_count": 702
+      },
+      {
+        "column": "ws_promo_sk",
+        "min": "1",
+        "max": "366",
+        "distinct_count": 366,
+        "null_count": 706
+      },
+      {
+        "column": "ws_order_number",
+        "min": "1",
+        "max": "240000",
+        "distinct_count": 240000,
+        "null_count": 0
+      },
+      {
+        "column": "ws_quantity",
+        "min": "1",
+        "max": "100",
+        "distinct_count": 100,
+        "null_count": 712
+      },
+      {
+        "column": "ws_wholesale_cost",
+        "min": "1.00",
+        "max": "100.00",
+        "distinct_count": 9901,
+        "null_count": 708
+      },
+      {
+        "column": "ws_list_price",
+        "min": "1.01",
+        "max": "300.00",
+        "distinct_count": 29650,
+        "null_count": 730
+      },
+      {
+        "column": "ws_sales_price",
+        "min": "0.00",
+        "max": "299.94",
+        "distinct_count": 27176,
+        "null_count": 694
+      },
+      {
+        "column": "ws_ext_discount_amt",
+        "min": "0.00",
+        "max": "29317.00",
+        "distinct_count": 513537,
+        "null_count": 712
+      },
+      {
+        "column": "ws_ext_sales_price",
+        "min": "0.00",
+        "max": "29566.35",
+        "distinct_count": 512709,
+        "null_count": 702
+      },
+      {
+        "column": "ws_ext_wholesale_cost",
+        "min": "1.00",
+        "max": "10000.00",
+        "distinct_count": 382118,
+        "null_count": 746
+      },
+      {
+        "column": "ws_ext_list_price",
+        "min": "1.11",
+        "max": "29970.00",
+        "distinct_count": 736577,
+        "null_count": 753
+      },
+      {
+        "column": "ws_ext_tax",
+        "min": "0.00",
+        "max": "2660.97",
+        "distinct_count": 101928,
+        "null_count": 705
+      },
+      {
+        "column": "ws_coupon_amt",
+        "min": "0.00",
+        "max": "27105.44",
+        "distinct_count": 242468,
+        "null_count": 739
+      },
+      {
+        "column": "ws_ext_ship_cost",
+        "min": "0.00",
+        "max": "14519.68",
+        "distinct_count": 318841,
+        "null_count": 712
+      },
+      {
+        "column": "ws_net_paid",
+        "min": "0.00",
+        "max": "29566.35",
+        "distinct_count": 568454,
+        "null_count": 704
+      },
+      {
+        "column": "ws_net_paid_inc_tax",
+        "min": "0.00",
+        "max": "32227.32",
+        "distinct_count": 746762,
+        "null_count": 762
+      },
+      {
+        "column": "ws_net_paid_inc_ship",
+        "min": "0.00",
+        "max": "41983.92",
+        "distinct_count": 744810,
+        "null_count": 0
+      },
+      {
+        "column": "ws_net_paid_inc_ship_tax",
+        "min": "0.00",
+        "max": "44644.89",
+        "distinct_count": 981717,
+        "null_count": 0
+      },
+      {
+        "column": "ws_net_profit",
+        "min": "-9965.00",
+        "max": "19710.90",
+        "distinct_count": 676684,
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "table_name": "web_site",
+    "row_count": 34,
+    "columns": [
+      {
+        "column": "web_site_sk",
+        "min": "1",
+        "max": "34",
+        "distinct_count": 34,
+        "null_count": 0
+      },
+      {
+        "column": "web_site_id",
+        "min": "AAAAAAAAABAAAAAA",
+        "max": "AAAAAAAAPBAAAAAA",
+        "distinct_count": 18,
+        "null_count": 0
+      },
+      {
+        "column": "web_rec_start_date",
+        "min": "1997-08-16",
+        "max": "2001-08-16",
+        "distinct_count": 4,
+        "null_count": 0
+      },
+      {
+        "column": "web_rec_end_date",
+        "min": "1999-08-16",
+        "max": "2001-08-15",
+        "distinct_count": 3,
+        "null_count": 17
+      },
+      {
+        "column": "web_name",
+        "min": "site_0",
+        "max": "site_5",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "web_open_date_sk",
+        "min": "2450526",
+        "max": "2450807",
+        "distinct_count": 18,
+        "null_count": 0
+      },
+      {
+        "column": "web_close_date_sk",
+        "min": "2446876",
+        "max": "2448956",
+        "distinct_count": 12,
+        "null_count": 6
+      },
+      {
+        "column": "web_class",
+        "min": "Unknown",
+        "max": "Unknown",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "web_manager",
+        "min": "Arnoldo Reed",
+        "max": "William Carter",
+        "distinct_count": 25,
+        "null_count": 0
+      },
+      {
+        "column": "web_mkt_id",
+        "min": "1",
+        "max": "6",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "web_mkt_class",
+        "min": "Components take even levels. Also ",
+        "max": "Years arrest quite different contexts; ani",
+        "distinct_count": 26,
+        "null_count": 0
+      },
+      {
+        "column": "web_mkt_desc",
+        "min": "Above possible winners shall add sure, beneficial others",
+        "max": "Young weeks would resign. Lessons might not assess a",
+        "distinct_count": 31,
+        "null_count": 0
+      },
+      {
+        "column": "web_market_manager",
+        "min": "Albert Leung",
+        "max": "William Reyes",
+        "distinct_count": 27,
+        "null_count": 0
+      },
+      {
+        "column": "web_company_id",
+        "min": "1",
+        "max": "6",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "web_company_name",
+        "min": "able",
+        "max": "pri",
+        "distinct_count": 6,
+        "null_count": 0
+      },
+      {
+        "column": "web_street_number",
+        "min": "184",
+        "max": "973",
+        "distinct_count": 26,
+        "null_count": 0
+      },
+      {
+        "column": "web_street_name",
+        "min": "11th ",
+        "max": "Wilson Ridge",
+        "distinct_count": 34,
+        "null_count": 0
+      },
+      {
+        "column": "web_street_type",
+        "min": "Ave",
+        "max": "Wy",
+        "distinct_count": 17,
+        "null_count": 0
+      },
+      {
+        "column": "web_suite_number",
+        "min": "Suite 100",
+        "max": "Suite X",
+        "distinct_count": 26,
+        "null_count": 0
+      },
+      {
+        "column": "web_city",
+        "min": "Fairview",
+        "max": "Oak Grove",
+        "distinct_count": 3,
+        "null_count": 0
+      },
+      {
+        "column": "web_county",
+        "min": "Williamson County",
+        "max": "Williamson County",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "web_state",
+        "min": "TN",
+        "max": "TN",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "web_zip",
+        "min": "31904",
+        "max": "38370",
+        "distinct_count": 3,
+        "null_count": 0
+      },
+      {
+        "column": "web_country",
+        "min": "United States",
+        "max": "United States",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "web_gmt_offset",
+        "min": "-5.00",
+        "max": "-5.00",
+        "distinct_count": 1,
+        "null_count": 0
+      },
+      {
+        "column": "web_tax_percentage",
+        "min": "0.00",
+        "max": "0.12",
+        "distinct_count": 11,
+        "null_count": 0
+      }
+    ]
+  }
+]
